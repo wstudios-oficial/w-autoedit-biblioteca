@@ -1,0 +1,31 @@
+PACK DE MÚSICA CC0 PARA VIDEOS
+==============================
+
+Todo lo que hay en este pack tiene licencia CC0 1.0 (dominio público):
+puedes usarlo en videos de YouTube, monetizados o no, editarlo y mezclarlo,
+sin pedir permiso y sin tener que dar crédito.
+https://creativecommons.org/publicdomain/zero/1.0/deed.es
+
+Cada archivo se comprobó uno por uno en su página de origen antes de descargarlo.
+En LICENCIAS_Y_FUENTES.csv (se abre con Excel) está el título original, el autor
+y el enlace de cada archivo, por si algún día necesitas demostrar de dónde salió.
+
+CONTENIDO
+---------
+Musica/ (63 temas, OpenGameArt y Freesound)
+  01_Misterio_y_tension   suspenso, documentales oscuros
+  02_Calma                reflexión, naturaleza
+  03_Energia              motivación, tecnología, deporte
+  04_Epica                historia, batallas, momentos grandes
+  05_Tristeza             finales, pérdidas
+
+NOTAS
+-----
+- Formato MP3 (compatible con CapCut, Premiere, DaVinci, etc.).
+  Los efectos están en MP3 128 kbps (la versión de vista previa de Freesound).
+  Si algún sonido lo necesitas en calidad original (WAV), entra al enlace del CSV
+  y descárgalo con una cuenta gratuita de Freesound; la licencia es la misma.
+- Unos pocos temas de OpenGameArt tienen doble licencia (CC0 y OGA-BY);
+  el autor deja elegir, así que puedes usarlos bajo CC0.
+- CC0 no impide que otras personas usen los mismos sonidos. Si YouTube Content ID
+  te marca un reclamo por un audio CC0, puedes disputarlo indicando el enlace del CSV.
